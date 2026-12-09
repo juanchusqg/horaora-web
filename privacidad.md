@@ -10,7 +10,7 @@ lang: es
 
 HoraOra es una app para ofrecer el tiempo de estudio y rezar por intenciones. Está pensada para que funcione casi entera en tu iPhone, sin cuenta. Esta política explica qué datos salen del iPhone, para qué y cómo borrarlos.
 
-**Contacto:** horaora.app@gmail.com
+**Responsable:** Juan Antonio de Quiroga Gumá · Contacto: horaora.app@gmail.com
 
 ## 1. Lo que se queda en tu iPhone
 

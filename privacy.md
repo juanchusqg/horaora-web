@@ -10,7 +10,7 @@ Last updated: December 9, 2026
 
 HoraOra is an app for offering up your study time and praying for intentions. It is designed to work almost entirely on your iPhone, without an account. This policy explains what data leaves your iPhone, why, and how to delete it.
 
-**Contact:** horaora.app@gmail.com
+**Controller:** Juan Antonio de Quiroga Gumá · Contact: horaora.app@gmail.com
 
 ## 1. What stays on your iPhone
 
